@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/carlos1219/nave/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/carlos1219/nave/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/carlos1219/nave/badge)](https://scorecard.dev/viewer/?uri=github.com/carlos1219/nave)
+[![Release](https://img.shields.io/github/v/release/carlos1219/nave?label=release)](https://github.com/carlos1219/nave/releases)
 [![Licencia: Apache-2.0](https://img.shields.io/badge/licencia-Apache--2.0-blue.svg)](LICENSE)
 
 **Nodo de Análisis y Verificación Estática.** Plataforma interna que escanea el código de los
@@ -11,6 +12,16 @@ comentario en la PR. Incluye una consola web para clasificar (triage) los hallaz
 
 El punto de partida de todo el diseño es una sola idea: **NAVE ejecuta herramientas sobre código
 que no es de fiar**, así que el propio escáner es superficie de ataque.
+
+> **In English —** NAVE is a SAST/SCA platform for GitHub: it scans every push and pull request with
+> Semgrep and Trivy, applies quality gates, and reports back as a check and PR comment. Its design
+> premise is that *the code being scanned is hostile*, so each scan runs in ephemeral, network-less
+> gVisor containers (rootless Docker) reachable only through an HMAC-signed runner. ~2,900 tests,
+> a 34-ADR decision log, a STRIDE threat model, a 36-finding attacker-style review (all fixed with
+> regression tests), and signed releases (cosign, CycloneDX SBOM, OpenSSF Scorecard).
+> Documentation is in Spanish; the code is in English.
+
+![NAVE bloqueando una pull request con hallazgos CRITICAL y HIGH](docs/img/pr-bloqueada.gif)
 
 ![Estadísticas de una organización](docs/img/estadisticas.png)
 

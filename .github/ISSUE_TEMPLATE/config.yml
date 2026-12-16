@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Vulnerabilidad de seguridad
+    url: https://github.com/carlos1219/nave/security/advisories/new
+    about: Informe privado, no un issue público.

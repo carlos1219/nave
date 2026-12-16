@@ -1,0 +1,13 @@
+name: Bug
+description: Algo no funciona como esperabas
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: Qué ocurre, description: "Pasos para reproducirlo y resultado esperado"}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Versión o commit}
+  - type: markdown
+    attributes: {value: "Si es una vulnerabilidad, **no** la publiques aquí: usa SECURITY.md."}
